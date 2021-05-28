@@ -14,7 +14,7 @@ Welcome to the ros_noetic_docker_env wiki!
 
 ### NVidia Docker Setup
 
-**You need to have nvidia graphics card. Skip this section if you don't.**
+**You need to have nvidia graphics card (I haven't tested if this works without it, but you can try steps 2 and 3 and see if it works!). Skip this section if you don't.**
 
 1) Install nvidia driver (>= nvidia-418)
 
@@ -47,3 +47,5 @@ sudo apt-get install nvidia-docker2
 sudo pkill -SIGHUP dockerd
 
  ```
+
+Test if nvidia-docker was installed correctly: `docker run --runtime=nvidia --rm nvidia/cuda nvidia-smi`
