@@ -26,7 +26,7 @@ Welcome to the ros_noetic_docker_env wiki!
   
   ```
 
-  Then, on Ubuntu from the menu / Dash, click on the "Additional Drivers" and on the tab with the same name, select the driver you want to use, and "Apply changes". Wait until the driver is downloaded and installed, and reboot.
+  Then, on Ubuntu from the menu / Dash, open "Software and Updates", and in the tab "Additional Drivers", select the driver you want to use (eg. latest stable version available), and "Apply changes". Wait until the driver is downloaded and installed, and reboot.
 
 2) Install [nvidia container toolkit](https://github.com/NVIDIA/nvidia-docker):
 
